@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "John Smith",
+    "department": "IT",
+    "email": "john.smith@example.com",
+    "phone": "+1-555-123-4567",
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "name": "Sarah Johnson",
+    "department": "Finance",
+    "email": "sarah.johnson@example.com",
+    "phone": "+1-555-987-6543",
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "name": "Michael Brown",
+    "department": "HR",
+    "email": "michael.brown@example.com",
+    "phone": "+1-555-555-1212",
+    "status": "Inactive"
+  }
+]
